@@ -15,9 +15,11 @@ Det var svårt att följa de steg som gavs för att ladda ner ett speciellt scri
 Nästa gång skall jag fortsätta med log in system och försöka komma in på att koda in registreringen.
 ## 2018-03-29
 # Vad har jag gjort
+Har börjat programmera in registreringsfunnktioner. Har länkat ihop min kod med databasen. Har börjat lägga till inputs med användarnamn och lösenord. Har även börjat kryptera in lösenordsfunktionen. Om ett användarnamn redan finns så har jag lagt till en rescue som tvingar användaren att byta användarnamn med hjälp av en output som säger "Username not available". Har även lagt till en funktion där man ska skriva in samma lösenord två gånger, och om de inte matchar så blir outputen "Passwords do not match"..
 # Vad var svårt? / Vad hade jag problem med?
+Hade problem med att skapa sekvensdiagram då jag glömt av hur de fungerar. 
 # Vad ska jag göra nästa gång?
-
+Nästa gång skall jag börja skriva kod som gör det möjligt att skapa kontakter, samt kommer jag att lägga till sekvensdiagram och ER-diagram i min projektbeskrivning.
 ## 2018-04-12
 # Vad har jag gjort
 # Vad var svårt? / Vad hade jag problem med?
