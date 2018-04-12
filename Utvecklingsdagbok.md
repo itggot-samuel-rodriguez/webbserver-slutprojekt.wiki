@@ -8,7 +8,7 @@ Nästa gång ska jag börja applicera mina diagram i SQL-databasen och börja ko
 
 ## 2018-03-22
 # Vad har jag gjort
-Har börjat programmera i app.rb och länka ihop den med index.slim. Har börjat programmera så att man kan logga in och registrera sig på hemsidan och börjat bolla med get och post mellan de olika slim-filerna och app.rb. Har startat upp en virtuell box.
+Har börjat programmera i app.rb och länka ihop den med index.slim. Har börjat programmera så att man kan logga in och registrera sig på hemsidan och börjat bolla med get och post mellan de olika slim-filerna och app.rb och detta med hjälp av att länka ihop min kod med min sekvenstabell/databas. Har även startat upp en virtuell box.
 # Vad var svårt? / Vad hade jag problem med?
 Det var svårt att följa de steg som gavs för att ladda ner ett speciellt script till den virtuella boxen eftersom det krävde att man skulle klona olika filer på rätt ställen och sedan starta upp den i kommandoprompten.
 # Vad ska jag göra nästa gång?
@@ -19,11 +19,14 @@ Har börjat programmera in registreringsfunnktioner. Har länkat ihop min kod me
 # Vad var svårt? / Vad hade jag problem med?
 Hade problem med att skapa sekvensdiagram då jag glömt av hur de fungerar. 
 # Vad ska jag göra nästa gång?
-Nästa gång skall jag börja skriva kod som gör det möjligt att skapa kontakter, samt kommer jag att lägga till sekvensdiagram och ER-diagram i min projektbeskrivning.
+Nästa gång skall jag börja skriva kod som gör det möjligt att skapa kontakter.
 ## 2018-04-12
 # Vad har jag gjort
+Har börjat skriva kod som möjliggör att skapa kontakter. Detta gjordes genom att först länka in databasen. Lade till en funktion i samma post där bugfixen fixas, eftersom man av någon anledning kunde skapa kontakter utan att logga in. Om man försöker göra detta så kommer ett message:"You are not logged in". 
 # Vad var svårt? / Vad hade jag problem med?
+Det tog lång tid att lista ut hur jag skulle lösa problemet med att skapa kontakter utan att vara inloggad.
 # Vad ska jag göra nästa gång?
+Nästa gång kommer jag att börja skriva kod som möjliggör att radera kontakter, samt kommer jag att lägga till sekvensdiagram och ER-diagram i min projektbeskrivning.
 
 ## 2018-04-19
 # Vad har jag gjort
