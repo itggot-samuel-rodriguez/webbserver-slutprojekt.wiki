@@ -32,8 +32,9 @@ Nästa gång kommer jag att börja skriva kod som möjliggör att radera kontakt
 # Vad har jag gjort
 Jag har skrivit kod som gör det möjligt att radera befintliga kontakter. Har även skrivit kod som möjliggör att uppdatera kontakter. Koden hämtar uppdaterings-id från routen och om man ändrar på route så kan man inte gå in i andras kontons kontakter och ändra. Den ger en check om du har tillgång till contact innan du kan uppdatera.
 # Vad var svårt? / Vad hade jag problem med?
-Problemet som uppstod idag var att det inte gick att kryptera in kontakternas lösenord till databasen.
+Problemet som uppstod idag var att det inte gick att kryptera in kontakternas lösenord till databasen. Det gick att registrera kontakter men inte att sedan logga in eftersom byebug startades när man tryckte på log in.
 # Vad ska jag göra nästa gång?
+Nästa gång skall jag föröka lösa klart problemet med inloggningen, sedan fortsätta med nya funktioner som att logga ut och error backup.
 
 ## 2018-04-26
 # Vad har jag gjort
