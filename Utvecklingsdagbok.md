@@ -38,8 +38,11 @@ Nästa gång skall jag föröka lösa klart problemet med inloggningen, sedan fo
 
 ## 2018-04-26
 # Vad har jag gjort
+idag har jag gjort det möjligt att registrera sig och skapa en hasch i databasen till det lösenord man skriver in vid registreringen. Jag har fixat ett problem med bugfix då den stannade upp hemsidan från att logga in.
 # Vad var svårt? / Vad hade jag problem med?
+satt länge och kunde inte connecta databasen och koden med hemsidan eftersom jag satt i fel dokument.
 # Vad ska jag göra nästa gång?
+Nästa gång skall jag börja med många till många relation och göra så att man kan logga ut. 
 
 ## 2018-05-03
 # Vad har jag gjort
