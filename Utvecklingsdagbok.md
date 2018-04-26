@@ -40,3 +40,8 @@ Nästa gång skall jag föröka lösa klart problemet med inloggningen, sedan fo
 # Vad har jag gjort
 # Vad var svårt? / Vad hade jag problem med?
 # Vad ska jag göra nästa gång?
+
+## 2018-05-03
+# Vad har jag gjort
+# Vad var svårt? / Vad hade jag problem med?
+# Vad ska jag göra nästa gång?
