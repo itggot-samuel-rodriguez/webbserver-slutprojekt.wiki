@@ -46,5 +46,6 @@ Nästa gång skall jag börja med många till många relation och göra så att 
 
 ## 2018-05-03
 # Vad har jag gjort
+Idag har jag skapat en många till många relation i min kod som möjliggör att många användare kan ha många kontakter på min hemsida var funktion alltså är kontaktlista. Jag har även raderat onödig och överflödig kod. Nu är hemsidan klar. Man kan registrera sig som en ny användare, logga in, skapa/lägga till kontakter, radera kontakter och logga ut. Man kan även se felmeddelanden som när man har skrivit in fel inloggning("user does not exist") och när en an användare inte finns att lägga till("username does ont exist"). 
 # Vad var svårt? / Vad hade jag problem med?
-# Vad ska jag göra nästa gång?
+Det tog lång tid att förstå hur jag skulle skapa en många till många relation, innan det blev som jag ville. Det var efter mycket trial and error de önskade resultaten framställdes.
